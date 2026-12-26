@@ -1,4 +1,4 @@
-A Sinner Maker Custom 3D parts mod filled with 80+ hair options, and some hats too!
+A Sinner Maker Custom 3D parts mod filled with 100+ hair options, hats and other accessories, too!
 
 Notes for installation:
 Drag and unzip the mels_meshes.zip folder into AppData\Roaming\Godot\app_userdata\Sinner Maker\mods\local (Do not download the full repository, you only need the mels_meshes.zip file!)
